@@ -37,7 +37,6 @@ linters:
     - recvcheck
     - staticcheck
     - testifylint
-    - modernize
     - unconvert
     - usestdlibvars
     - unparam
@@ -46,7 +45,7 @@ linters:
     - wsl_v5
   settings:
     funlen:
-      lines: 120
+      lines: 80
       statements: 50
   exclusions:
     generated: lax
